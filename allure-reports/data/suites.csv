@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","13636","Mouse Drag & Drop","chromium","2026-12-05","passed","2026-12-05","","day8-KeyMouse.spec.js","",""
+"","15351","Mouse Hover Actions","chromium","2026-12-05","passed","2026-12-05","","day8-KeyMouse.spec.js","",""
+"","31403","Handling Multiple DropDown","chromium","2026-12-01","passed","2026-12-01","","day3-DropDown.spec.js","",""
+"","25673","Handling Single DropDown","chromium","2026-12-01","passed","2026-12-01","","day3-DropDown.spec.js","",""
+"","11293","Handle Right Click","chromium","2026-12-05","passed","2026-12-05","","day8-KeyMouse.spec.js","",""
+"","20351","Handling KeyBoard Actions","chromium","2026-12-05","passed","2026-12-05","","day8-KeyMouse.spec.js","",""
+"","16483","Mouse Double Actions","chromium","2026-12-05","passed","2026-12-05","","day8-KeyMouse.spec.js","",""

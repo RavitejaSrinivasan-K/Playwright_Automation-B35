@@ -1,0 +1,11 @@
+{
+  accessToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTIsInVzZXJuYW1lIjoibWlhciIsImVtYWlsIjoibWlhLnJvZHJpZ3VlekB4LmR1bW15anNvbi5jb20iLCJmaXJzdE5hbWUiOiJNaWEiLCJsYXN0TmFtZSI6IlJvZHJpZ3VleiIsImdlbmRlciI6ImZlbWFsZSIsImltYWdlIjoiaHR0cHM6Ly9kdW1teWpzb24uY29tL2ljb24vbWlhci8xMjgiLCJpYXQiOjE3OTY2MTk1ODgsImV4cCI6MTc5NjYyMzE4OH0.RCwIi1uJ9jjwrFByNIVcame3qME14TmLNXbYJ-rG6Sw',
+  refreshToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTIsInVzZXJuYW1lIjoibWlhciIsImVtYWlsIjoibWlhLnJvZHJpZ3VlekB4LmR1bW15anNvbi5jb20iLCJmaXJzdE5hbWUiOiJNaWEiLCJsYXN0TmFtZSI6IlJvZHJpZ3VleiIsImdlbmRlciI6ImZlbWFsZSIsImltYWdlIjoiaHR0cHM6Ly9kdW1teWpzb24uY29tL2ljb24vbWlhci8xMjgiLCJpYXQiOjE3OTY2MTk1ODgsImV4cCI6MTc5OTIxMTU4OH0.uK2izYZOfysvseOI8sqvmdMWrRxmY3nHAwhSmjgrxF4',
+  id: 12,
+  username: 'miar',
+  email: 'mia.rodriguez@x.dummyjson.com',
+  firstName: 'Mia',
+  lastName: 'Rodriguez',
+  gender: 'female',
+  image: 'https://dummyjson.com/icon/miar/128'
+}
